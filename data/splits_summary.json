@@ -1,0 +1,42 @@
+{
+  "n_total": 5022,
+  "n_train": 4018,
+  "n_val": 502,
+  "n_test": 502,
+  "sample_train_smiles": [
+    "N[S](=O)(=O)C1=CC=C(NC2=CC=NC(=N2)NC(=O)N[S](=O)(=O)C3=CC=C(Cl)C=C3)C=C1",
+    "[O-][N+](=O)N1CN(CN(C1)[N+]([O-])=O)[N+]([O-])=O",
+    "Oc(c(ccc1)CC)c1",
+    "CC1CC2C3CCC(O)(C(=O)C)C3(C)CC(O)C2(F)C4(C)C=CC(=O)C=C14",
+    "COc2c1occc1cc3ccc(=O)oc23",
+    "ClC1=CC=C(C=C1Cl)C2=C(Cl)C(=C(Cl)C(=C2Cl)Cl)Cl",
+    "CN(C)C(=O)N(C)C",
+    "CCCCCC(=O)OC",
+    "Oc1c(I)cc(C#N)cc1I",
+    "CCCCCC(O)/C=C/C1C(O)CC(O)C1C\\C=C\\CCCC(O)=O"
+  ],
+  "sample_val_smiles": [
+    "CCCCCCCCCCCCO",
+    "NC(=O)N/N=C/C1=CC=C(O1)[N+]([O-])=O",
+    "CC(C)NCC(O)COC1=C(CC=C)C=CC=C1",
+    "CCCCCCCI",
+    "CC",
+    "Cc1cc(NS(=O)(=O)c2ccc(N)cc2)no1",
+    "OC(C(CCC1C)C(C)C)C1",
+    "CC1CCC(C)CC1",
+    "CCOC=C",
+    "NC1CONC1=O"
+  ],
+  "sample_test_smiles": [
+    "CC1=NOC(=C1C)N[S](=O)(=O)C2=CC=C(N)C=C2",
+    "CCCC(=O)[N]1C=NC2=C1C(=O)N(C)C(=O)N2C",
+    "Nc1nccs1",
+    "CCC(CC=C)(C(=O)NC(N)=O)C(=O)OC",
+    "n(nccc1)c1",
+    "Nc1ccc(cc1)S(=O)(=O)Nc2ccnn2c3ccccc3",
+    "CC1=CC(=NC(=N1)C)N[S](=O)(=O)C2=CC=C(N)C=C2",
+    "OC(=O)CCC1=CC=CC=C1",
+    "C1C(O)CCC2(C)CC3CCC4(C)C5(C)CC6OCC(C)CC6OC5CC4C3C=C21",
+    "CCCCCC(=O)NNC(=O)C1=CC=NC=C1"
+  ]
+}

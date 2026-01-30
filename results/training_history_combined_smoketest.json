@@ -1,0 +1,65 @@
+{
+  "history": {
+    "train_loss": [
+      15.493710279464722,
+      7.941435217857361
+    ],
+    "train_r2": [
+      -2.32015582957196,
+      -0.7026515492179846
+    ],
+    "train_rmse": [
+      3.97705078125,
+      2.848031759262085
+    ],
+    "val_loss": [
+      13.371318817138672,
+      12.183646202087402
+    ],
+    "val_r2": [
+      -1.4899690012363114,
+      -1.2688037027846555
+    ],
+    "val_rmse": [
+      3.6566812992095947,
+      3.4905080795288086
+    ],
+    "learning_rate": [
+      0.001,
+      0.001
+    ]
+  },
+  "test_metrics": {
+    "r2": -2.961439066785909,
+    "rmse": 3.637432813644409,
+    "mae": 3.1512436866760254
+  },
+  "config": {
+    "dataset": "combined",
+    "combined_path": "data/combined_with_solvent_props.csv",
+    "test_size": 0.1,
+    "val_size": 0.1,
+    "batch_size": 64,
+    "num_workers": 0,
+    "model_type": "gcn",
+    "hidden_dim": 128,
+    "num_gcn_layers": 3,
+    "num_mlp_layers": 2,
+    "dropout_rate": 0.3,
+    "pooling_type": "mean",
+    "learning_rate": 0.001,
+    "weight_decay": 1e-05,
+    "num_epochs": 2,
+    "early_stopping_patience": 5,
+    "early_stopping_delta": 0.0,
+    "print_every": 1,
+    "model_save_path": "models/best_model_combined_smoketest.pt",
+    "history_save_path": "results/training_history_combined_smoketest.json",
+    "seed": 42,
+    "max_samples": 300,
+    "graph_feat_dim": 6,
+    "use_graph_features_in_base": false,
+    "use_solvent_mlp": false
+  },
+  "training_time": 0.23460841178894043
+}

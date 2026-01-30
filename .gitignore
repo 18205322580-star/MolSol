@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+.conda/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local runs / artifacts
+results/*
+!results/*.json
+models/*.pt
+
+# Datasets (keep small curated samples only)
+data/external/
+
+# Logs
+*.log
+session_log_*.md

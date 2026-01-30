@@ -1,0 +1,12 @@
+solvent,smiles,dielectric,protic,hbd,hba,miscible_with_water
+water,O,78.5,1,1,1,1
+dmso,CS(=O)C,46.7,0,0,1,1
+methanol,CO,32.6,1,1,1,1
+ethanol,CCO,24.6,1,1,1,1
+acetone,CC(=O)C,20.7,0,0,1,1
+acetonitrile,CC#N,36.6,0,0,1,1
+chloroform,ClC(Cl)Cl,4.81,0,0,0,0
+dichloromethane,ClCCl,8.93,0,0,0,0
+toluene,Cc1ccccc1,2.38,0,0,0,0
+ethyl acetate,CCOC(=O)C,6.02,0,0,1,0
+hexane,CCCCCC,1.89,0,0,0,0
