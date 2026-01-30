@@ -76,12 +76,12 @@ GNN将分子视为图结构（原子=节点，化学键=边），通过**消息�
 
 ```bash
 # 克隆项目
-git clone <repository-url>
-cd molecular-solubility-gnn
+git clone https://github.com/18205322580-star/MolSol
+cd MolSol
 
 # 创建conda环境
-conda create -n gnn-solubility python=3.9
-conda activate gnn-solubility
+conda create -n MolSol python=3.9
+conda activate MolSol
 
 # 安装依赖
 pip install -r requirements.txt
@@ -121,7 +121,7 @@ jupyter notebook demo.ipynb
 ## 项目结构
 
 ```
-molecular-solubility-gnn/
+MolSol/
 │
 ├── data_utils.py          # 数据预处理：SMILES → 图结构
 ├── model.py               # GNN模型定义（GCN/GIN）
@@ -131,8 +131,7 @@ molecular-solubility-gnn/
 ├── requirements.txt       # 依赖列表
 │
 ├── 技术文档.md             # 详细技术说明
-├── 面试Q&A手册.md          # 面试准备材料
-└── 3分钟项目介绍脚本.md     # 快速项目介绍
+
 ```
 
 ---
