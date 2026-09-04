@@ -2,14 +2,6 @@
 
 基于图神经网络（GNN）的分子水溶性预测工具 | AI for Chemistry
 
-## 🚀 快速开始
-```bash
-pip install -r requirements.txt
-python predict.py --smiles "CCO"  # 输出：logS = -0.32
-
-```
-# 基于图神经网络的分子溶解度预测
-
 > 一个完整的端到端项目，使用图神经网络(GNN)预测化学分子的水溶解度。适合化学背景学生学习深度学习和分子性质预测。
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
