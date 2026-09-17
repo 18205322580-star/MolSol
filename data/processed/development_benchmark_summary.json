@@ -1,0 +1,8 @@
+{
+  "benchmark": "development_cold_solute_fold0",
+  "manifest_hash": "ae36220212e488cd3161f77dd99ebc2872139ecbe3d210a9324496b708c202e1",
+  "n_test": 25087,
+  "n_train": 80975,
+  "n_val": 19371,
+  "source_manifest_hash": "7ff7d4431f8664d968a923b1c1e9328036cb4e068d6c335824409d8e21da7407"
+}

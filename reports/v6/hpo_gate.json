@@ -1,0 +1,14 @@
+{
+  "hpo_pass": true,
+  "retain_v5_parameters_if_no_gain": false,
+  "rmse_ci95_v6_minus_v5": [
+    -0.04824793355887823,
+    -0.030193291307308707
+  ],
+  "rmse_difference_v6_minus_v5": -0.03925169959824659,
+  "rmse_improvement_v5_minus_v6": 0.03925169959824659,
+  "rule": "no improvement or improvement <0.005 without CI support => HPO NO MATERIAL GAIN",
+  "status": "HPO PASS",
+  "v5_RMSE": 0.8144804103854075,
+  "v6_RMSE": 0.7752287107871609
+}

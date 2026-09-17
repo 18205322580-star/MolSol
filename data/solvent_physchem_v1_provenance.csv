@@ -1,0 +1,551 @@
+canonical_solvent_smiles,display_name,property_name,value,unit,reference_temperature_C,source_reference,source_type
+CCO,ethanol,dielectric_constant,24.852,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCO,ethanol,refractive_index_D25,1.3593,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCO,ethanol,dipole_moment,1.69,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+CCO,ethanol,density,0.7893,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/702/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CCO,ethanol,kamlet_taft_alpha,0.86,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CCO,ethanol,kamlet_taft_beta,0.75,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CCO,ethanol,kamlet_taft_pi_star,0.54,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CCO,ethanol,hansen_delta_D,15.8,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCO,ethanol,hansen_delta_P,8.8,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCO,ethanol,hansen_delta_H,19.4,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CO,methanol,dielectric_constant,32.613,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CO,methanol,refractive_index_D25,1.3265,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CO,methanol,dipole_moment,1.7,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+CO,methanol,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CO,methanol,kamlet_taft_alpha,0.98,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CO,methanol,kamlet_taft_beta,0.66,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CO,methanol,kamlet_taft_pi_star,0.6,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CO,methanol,hansen_delta_D,14.7,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CO,methanol,hansen_delta_P,12.3,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CO,methanol,hansen_delta_H,22.3,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CC(C)O,isopropanol,dielectric_constant,19.264,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(C)O,isopropanol,refractive_index_D25,1.3752,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(C)O,isopropanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)O,isopropanol,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)O,isopropanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)O,isopropanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)O,isopropanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)O,isopropanol,hansen_delta_D,15.8,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CC(C)O,isopropanol,hansen_delta_P,6.1,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CC(C)O,isopropanol,hansen_delta_H,16.4,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCOC(C)=O,ethyl acetate,dielectric_constant,5.9867,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCOC(C)=O,ethyl acetate,refractive_index_D25,1.3704,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCOC(C)=O,ethyl acetate,dipole_moment,1.78,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+CCOC(C)=O,ethyl acetate,density,0.9003,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/8857/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CCOC(C)=O,ethyl acetate,kamlet_taft_alpha,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CCOC(C)=O,ethyl acetate,kamlet_taft_beta,0.45,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CCOC(C)=O,ethyl acetate,kamlet_taft_pi_star,0.55,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CCOC(C)=O,ethyl acetate,hansen_delta_D,15.8,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCOC(C)=O,ethyl acetate,hansen_delta_P,5.3,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCOC(C)=O,ethyl acetate,hansen_delta_H,7.2,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCCO,n-propanol,dielectric_constant,20.524,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCO,n-propanol,refractive_index_D25,1.3837,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCO,n-propanol,dipole_moment,1.68,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+CCCO,n-propanol,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCO,n-propanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCO,n-propanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCO,n-propanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCO,n-propanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCO,n-propanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCO,n-propanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+O,water,dielectric_constant,78.355,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+O,water,refractive_index_D25,1.3323,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+O,water,dipole_moment,1.85,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+O,water,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+O,water,kamlet_taft_alpha,1.17,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+O,water,kamlet_taft_beta,0.47,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+O,water,kamlet_taft_pi_star,1.09,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+O,water,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+O,water,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+O,water,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)=O,acetone,dielectric_constant,20.493,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(C)=O,acetone,refractive_index_D25,1.3559,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(C)=O,acetone,dipole_moment,2.88,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+CC(C)=O,acetone,density,0.7845,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/180/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CC(C)=O,acetone,kamlet_taft_alpha,0.08,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CC(C)=O,acetone,kamlet_taft_beta,0.43,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CC(C)=O,acetone,kamlet_taft_pi_star,0.71,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CC(C)=O,acetone,hansen_delta_D,15.5,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CC(C)=O,acetone,hansen_delta_P,10.4,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CC(C)=O,acetone,hansen_delta_H,7.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCCCO,n-butanol,dielectric_constant,17.332,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCO,n-butanol,refractive_index_D25,1.3971,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCO,n-butanol,dipole_moment,1.66,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+CCCCO,n-butanol,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCO,n-butanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCO,n-butanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCO,n-butanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCO,n-butanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCO,n-butanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCO,n-butanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC#N,acetonitrile,dielectric_constant,35.688,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC#N,acetonitrile,refractive_index_D25,1.3416,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC#N,acetonitrile,dipole_moment,3.92,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+CC#N,acetonitrile,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC#N,acetonitrile,kamlet_taft_alpha,0.19,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CC#N,acetonitrile,kamlet_taft_beta,0.4,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CC#N,acetonitrile,kamlet_taft_pi_star,0.75,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CC#N,acetonitrile,hansen_delta_D,15.3,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CC#N,acetonitrile,hansen_delta_P,18.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CC#N,acetonitrile,hansen_delta_H,6.1,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CN(C)C=O,DMF,dielectric_constant,37.219,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CN(C)C=O,DMF,refractive_index_D25,1.428,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CN(C)C=O,DMF,dipole_moment,3.82,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+CN(C)C=O,DMF,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CN(C)C=O,DMF,kamlet_taft_alpha,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CN(C)C=O,DMF,kamlet_taft_beta,0.69,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CN(C)C=O,DMF,kamlet_taft_pi_star,0.88,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CN(C)C=O,DMF,hansen_delta_D,17.4,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CN(C)C=O,DMF,hansen_delta_P,13.7,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CN(C)C=O,DMF,hansen_delta_H,11.3,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CC(C)CO,isobutanol,dielectric_constant,16.777,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(C)CO,isobutanol,refractive_index_D25,1.3938,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(C)CO,isobutanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CO,isobutanol,density,0.8018,g/mL,24.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6560/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CC(C)CO,isobutanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CO,isobutanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CO,isobutanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CO,isobutanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CO,isobutanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CO,isobutanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+Cc1ccccc1,toluene,dielectric_constant,2.3741,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+Cc1ccccc1,toluene,refractive_index_D25,1.4936,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+Cc1ccccc1,toluene,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+Cc1ccccc1,toluene,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+Cc1ccccc1,toluene,kamlet_taft_alpha,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+Cc1ccccc1,toluene,kamlet_taft_beta,0.11,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+Cc1ccccc1,toluene,kamlet_taft_pi_star,0.54,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+Cc1ccccc1,toluene,hansen_delta_D,18.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+Cc1ccccc1,toluene,hansen_delta_P,1.4,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+Cc1ccccc1,toluene,hansen_delta_H,2.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+COC(C)=O,methyl acetate,dielectric_constant,6.8615,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+COC(C)=O,methyl acetate,refractive_index_D25,1.3589,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+COC(C)=O,methyl acetate,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)=O,methyl acetate,density,0.9342,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6584/JSON?heading=Density,PubChem_CRC_peer_reviewed
+COC(C)=O,methyl acetate,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)=O,methyl acetate,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)=O,methyl acetate,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)=O,methyl acetate,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)=O,methyl acetate,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)=O,methyl acetate,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+C1COCCO1,"1,4-dioxane",dielectric_constant,2.2099,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+C1COCCO1,"1,4-dioxane",refractive_index_D25,1.4204,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+C1COCCO1,"1,4-dioxane",dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+C1COCCO1,"1,4-dioxane",density,1.0337,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/31275/JSON?heading=Density,PubChem_CRC_peer_reviewed
+C1COCCO1,"1,4-dioxane",kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+C1COCCO1,"1,4-dioxane",kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+C1COCCO1,"1,4-dioxane",kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+C1COCCO1,"1,4-dioxane",hansen_delta_D,17.5,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+C1COCCO1,"1,4-dioxane",hansen_delta_P,1.8,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+C1COCCO1,"1,4-dioxane",hansen_delta_H,9.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCC(C)=O,2-butanone,dielectric_constant,18.246,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCC(C)=O,2-butanone,refractive_index_D25,1.3764,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCC(C)=O,2-butanone,dipole_moment,2.78,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+CCC(C)=O,2-butanone,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCC(C)=O,2-butanone,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCC(C)=O,2-butanone,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCC(C)=O,2-butanone,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCC(C)=O,2-butanone,hansen_delta_D,16.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCC(C)=O,2-butanone,hansen_delta_P,9.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCC(C)=O,2-butanone,hansen_delta_H,5.1,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+C1CCOC1,THF,dielectric_constant,7.4257,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+C1CCOC1,THF,refractive_index_D25,1.4044,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+C1CCOC1,THF,dipole_moment,1.63,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+C1CCOC1,THF,density,0.8833,g/mL,25.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/8028/JSON?heading=Density,PubChem_CRC_peer_reviewed
+C1CCOC1,THF,kamlet_taft_alpha,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+C1CCOC1,THF,kamlet_taft_beta,0.55,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+C1CCOC1,THF,kamlet_taft_pi_star,0.58,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+C1CCOC1,THF,hansen_delta_D,16.8,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+C1CCOC1,THF,hansen_delta_P,5.7,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+C1CCOC1,THF,hansen_delta_H,8.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCCCCO,n-pentanol,dielectric_constant,15.13,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCCO,n-pentanol,refractive_index_D25,1.408,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCCO,n-pentanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCO,n-pentanol,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCO,n-pentanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCO,n-pentanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCO,n-pentanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCO,n-pentanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCO,n-pentanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCO,n-pentanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCC(C)O,sec-butanol,dielectric_constant,15.944,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCC(C)O,sec-butanol,refractive_index_D25,1.3949,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCC(C)O,sec-butanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCC(C)O,sec-butanol,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCC(C)O,sec-butanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCC(C)O,sec-butanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCC(C)O,sec-butanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCC(C)O,sec-butanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCC(C)O,sec-butanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCC(C)O,sec-butanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOC(C)=O,n-butyl acetate,dielectric_constant,4.9941,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCOC(C)=O,n-butyl acetate,refractive_index_D25,1.3923,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCOC(C)=O,n-butyl acetate,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOC(C)=O,n-butyl acetate,density,0.8825,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/31272/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CCCCOC(C)=O,n-butyl acetate,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOC(C)=O,n-butyl acetate,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOC(C)=O,n-butyl acetate,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOC(C)=O,n-butyl acetate,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOC(C)=O,n-butyl acetate,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOC(C)=O,n-butyl acetate,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOC(C)=O,n-propyl acetate,dielectric_constant,5.5205,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCOC(C)=O,n-propyl acetate,refractive_index_D25,1.3822,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCOC(C)=O,n-propyl acetate,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOC(C)=O,n-propyl acetate,density,0.882,g/mL,25.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/7997/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CCCOC(C)=O,n-propyl acetate,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOC(C)=O,n-propyl acetate,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOC(C)=O,n-propyl acetate,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOC(C)=O,n-propyl acetate,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOC(C)=O,n-propyl acetate,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOC(C)=O,n-propyl acetate,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCC,n-hexane,dielectric_constant,1.8819,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCCC,n-hexane,refractive_index_D25,1.3722,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCCC,n-hexane,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCC,n-hexane,density,0.6606,g/mL,25.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/8058/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CCCCCC,n-hexane,kamlet_taft_alpha,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CCCCCC,n-hexane,kamlet_taft_beta,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CCCCCC,n-hexane,kamlet_taft_pi_star,-0.04,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CCCCCC,n-hexane,hansen_delta_D,14.9,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCCCCC,n-hexane,hansen_delta_P,0.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCCCCC,n-hexane,hansen_delta_H,0.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+C1CCCCC1,cyclohexane,dielectric_constant,2.0165,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+C1CCCCC1,cyclohexane,refractive_index_D25,1.4235,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+C1CCCCC1,cyclohexane,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+C1CCCCC1,cyclohexane,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+C1CCCCC1,cyclohexane,kamlet_taft_alpha,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+C1CCCCC1,cyclohexane,kamlet_taft_beta,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+C1CCCCC1,cyclohexane,kamlet_taft_pi_star,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+C1CCCCC1,cyclohexane,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+C1CCCCC1,cyclohexane,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+C1CCCCC1,cyclohexane,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CS(C)=O,DMSO,dielectric_constant,46.826,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CS(C)=O,DMSO,refractive_index_D25,1.4783,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CS(C)=O,DMSO,dipole_moment,3.96,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+CS(C)=O,DMSO,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CS(C)=O,DMSO,kamlet_taft_alpha,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CS(C)=O,DMSO,kamlet_taft_beta,0.76,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CS(C)=O,DMSO,kamlet_taft_pi_star,1.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CS(C)=O,DMSO,hansen_delta_D,18.4,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CS(C)=O,DMSO,hansen_delta_P,16.4,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CS(C)=O,DMSO,hansen_delta_H,10.2,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+OCCO,ethylene glycol,dielectric_constant,40.245,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+OCCO,ethylene glycol,refractive_index_D25,1.4306,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+OCCO,ethylene glycol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+OCCO,ethylene glycol,density,1.1135,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/174/JSON?heading=Density,PubChem_CRC_peer_reviewed
+OCCO,ethylene glycol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+OCCO,ethylene glycol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+OCCO,ethylene glycol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+OCCO,ethylene glycol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+OCCO,ethylene glycol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+OCCO,ethylene glycol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CN1CCCC1=O,NMP,dielectric_constant,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CN1CCCC1=O,NMP,refractive_index_D25,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CN1CCCC1=O,NMP,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CN1CCCC1=O,NMP,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CN1CCCC1=O,NMP,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CN1CCCC1=O,NMP,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CN1CCCC1=O,NMP,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CN1CCCC1=O,NMP,hansen_delta_D,18.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CN1CCCC1=O,NMP,hansen_delta_P,12.3,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CN1CCCC1=O,NMP,hansen_delta_H,7.2,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+ClC(Cl)Cl,chloroform,dielectric_constant,4.7113,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+ClC(Cl)Cl,chloroform,refractive_index_D25,1.4431,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+ClC(Cl)Cl,chloroform,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClC(Cl)Cl,chloroform,density,1.4788,g/mL,25.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6212/JSON?heading=Density,PubChem_CRC_peer_reviewed
+ClC(Cl)Cl,chloroform,kamlet_taft_alpha,0.2,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+ClC(Cl)Cl,chloroform,kamlet_taft_beta,0.1,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+ClC(Cl)Cl,chloroform,kamlet_taft_pi_star,0.58,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+ClC(Cl)Cl,chloroform,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClC(Cl)Cl,chloroform,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClC(Cl)Cl,chloroform,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCCO,n-octanol,dielectric_constant,9.8629,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCCCCCO,n-octanol,refractive_index_D25,1.4279,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCCCCCO,n-octanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCCO,n-octanol,density,0.8262,g/mL,25.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/957/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CCCCCCCCO,n-octanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCCO,n-octanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCCO,n-octanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCCO,n-octanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCCO,n-octanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCCO,n-octanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)O,acetic acid,dielectric_constant,6.2528,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(=O)O,acetic acid,refractive_index_D25,1.3698,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(=O)O,acetic acid,dipole_moment,1.74,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+CC(=O)O,acetic acid,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)O,acetic acid,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)O,acetic acid,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)O,acetic acid,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)O,acetic acid,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)O,acetic acid,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)O,acetic acid,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClCCl,dichloromethane,dielectric_constant,8.93,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+ClCCl,dichloromethane,refractive_index_D25,1.4212,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+ClCCl,dichloromethane,dipole_moment,1.6,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+ClCCl,dichloromethane,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClCCl,dichloromethane,kamlet_taft_alpha,0.13,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+ClCCl,dichloromethane,kamlet_taft_beta,0.1,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+ClCCl,dichloromethane,kamlet_taft_pi_star,0.82,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+ClCCl,dichloromethane,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClCCl,dichloromethane,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClCCl,dichloromethane,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OC(C)C,isopropyl acetate,dielectric_constant,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OC(C)C,isopropyl acetate,refractive_index_D25,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OC(C)C,isopropyl acetate,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OC(C)C,isopropyl acetate,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OC(C)C,isopropyl acetate,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OC(C)C,isopropyl acetate,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OC(C)C,isopropyl acetate,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OC(C)C,isopropyl acetate,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OC(C)C,isopropyl acetate,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OC(C)C,isopropyl acetate,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+O=C1CCCCC1,cyclohexanone,dielectric_constant,15.619,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+O=C1CCCCC1,cyclohexanone,refractive_index_D25,1.4507,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+O=C1CCCCC1,cyclohexanone,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+O=C1CCCCC1,cyclohexanone,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+O=C1CCCCC1,cyclohexanone,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+O=C1CCCCC1,cyclohexanone,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+O=C1CCCCC1,cyclohexanone,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+O=C1CCCCC1,cyclohexanone,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+O=C1CCCCC1,cyclohexanone,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+O=C1CCCCC1,cyclohexanone,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOC=O,ethyl formate,dielectric_constant,8.331,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCOC=O,ethyl formate,refractive_index_D25,1.3575,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCOC=O,ethyl formate,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOC=O,ethyl formate,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOC=O,ethyl formate,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOC=O,ethyl formate,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOC=O,ethyl formate,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOC=O,ethyl formate,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOC=O,ethyl formate,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOC=O,ethyl formate,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)N(C)C,DMAc,dielectric_constant,37.781,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(=O)N(C)C,DMAc,refractive_index_D25,1.4358,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(=O)N(C)C,DMAc,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)N(C)C,DMAc,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)N(C)C,DMAc,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)N(C)C,DMAc,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)N(C)C,DMAc,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)N(C)C,DMAc,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)N(C)C,DMAc,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)N(C)C,DMAc,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CCO,isopentanol,dielectric_constant,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CCO,isopentanol,refractive_index_D25,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CCO,isopentanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CCO,isopentanol,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CCO,isopentanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CCO,isopentanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CCO,isopentanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CCO,isopentanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CCO,isopentanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)CCO,isopentanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(O)CO,propylene glycol,dielectric_constant,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(O)CO,propylene glycol,refractive_index_D25,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(O)CO,propylene glycol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(O)CO,propylene glycol,density,1.0361,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/1030/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CC(O)CO,propylene glycol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(O)CO,propylene glycol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(O)CO,propylene glycol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(O)CO,propylene glycol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(O)CO,propylene glycol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(O)CO,propylene glycol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCO,2-ethoxyethanol,dielectric_constant,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCO,2-ethoxyethanol,refractive_index_D25,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCO,2-ethoxyethanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCO,2-ethoxyethanol,density,0.9253,g/mL,25.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/8076/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CCOCCO,2-ethoxyethanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCO,2-ethoxyethanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCO,2-ethoxyethanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCO,2-ethoxyethanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCO,2-ethoxyethanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCO,2-ethoxyethanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClCCCl,"1,2-dichloroethane",dielectric_constant,10.125,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+ClCCCl,"1,2-dichloroethane",refractive_index_D25,1.4425,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+ClCCCl,"1,2-dichloroethane",dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClCCCl,"1,2-dichloroethane",density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClCCCl,"1,2-dichloroethane",kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClCCCl,"1,2-dichloroethane",kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClCCCl,"1,2-dichloroethane",kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClCCCl,"1,2-dichloroethane",hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClCCCl,"1,2-dichloroethane",hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClCCCl,"1,2-dichloroethane",hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCC,n-heptane,dielectric_constant,1.9113,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCCCC,n-heptane,refractive_index_D25,1.3855,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCCCC,n-heptane,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCC,n-heptane,density,0.6795,g/mL,25.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/8900/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CCCCCCC,n-heptane,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCC,n-heptane,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCC,n-heptane,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCC,n-heptane,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCC,n-heptane,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCC,n-heptane,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+c1ccccc1,benzene,dielectric_constant,2.2706,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+c1ccccc1,benzene,refractive_index_D25,1.4972,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+c1ccccc1,benzene,dipole_moment,0.0,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+c1ccccc1,benzene,density,0.8756,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/241/JSON?heading=Density,PubChem_CRC_peer_reviewed
+c1ccccc1,benzene,kamlet_taft_alpha,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+c1ccccc1,benzene,kamlet_taft_beta,0.1,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+c1ccccc1,benzene,kamlet_taft_pi_star,0.59,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+c1ccccc1,benzene,hansen_delta_D,18.4,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+c1ccccc1,benzene,hansen_delta_P,0.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+c1ccccc1,benzene,hansen_delta_H,2.0,MPa^0.5,20-25,https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393,peer_reviewed_table
+CCCCCCO,n-hexanol,dielectric_constant,12.51,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCCCO,n-hexanol,refractive_index_D25,1.4162,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCCCO,n-hexanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCO,n-hexanol,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCO,n-hexanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCO,n-hexanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCO,n-hexanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCO,n-hexanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCO,n-hexanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCO,n-hexanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COCCO,2-methoxyethanol,dielectric_constant,17.2,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+COCCO,2-methoxyethanol,refractive_index_D25,1.4003,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+COCCO,2-methoxyethanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COCCO,2-methoxyethanol,density,0.9647,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/8019/JSON?heading=Density,PubChem_CRC_peer_reviewed
+COCCO,2-methoxyethanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COCCO,2-methoxyethanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COCCO,2-methoxyethanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COCCO,2-methoxyethanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COCCO,2-methoxyethanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COCCO,2-methoxyethanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OCC(C)C,isobutyl acetate,dielectric_constant,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OCC(C)C,isobutyl acetate,refractive_index_D25,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OCC(C)C,isobutyl acetate,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OCC(C)C,isobutyl acetate,density,0.8712,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/8038/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CC(=O)OCC(C)C,isobutyl acetate,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OCC(C)C,isobutyl acetate,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OCC(C)C,isobutyl acetate,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OCC(C)C,isobutyl acetate,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OCC(C)C,isobutyl acetate,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)OCC(C)C,isobutyl acetate,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClC(Cl)(Cl)Cl,tetrachloromethane,dielectric_constant,2.228,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+ClC(Cl)(Cl)Cl,tetrachloromethane,refractive_index_D25,1.4574,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+ClC(Cl)(Cl)Cl,tetrachloromethane,dipole_moment,0.0,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+ClC(Cl)(Cl)Cl,tetrachloromethane,density,1.594,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/5943/JSON?heading=Density,PubChem_CRC_peer_reviewed
+ClC(Cl)(Cl)Cl,tetrachloromethane,kamlet_taft_alpha,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+ClC(Cl)(Cl)Cl,tetrachloromethane,kamlet_taft_beta,0.1,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+ClC(Cl)(Cl)Cl,tetrachloromethane,kamlet_taft_pi_star,0.28,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+ClC(Cl)(Cl)Cl,tetrachloromethane,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClC(Cl)(Cl)Cl,tetrachloromethane,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+ClC(Cl)(Cl)Cl,tetrachloromethane,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCOC(C)=O,n-pentyl acetate,dielectric_constant,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCOC(C)=O,n-pentyl acetate,refractive_index_D25,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCOC(C)=O,n-pentyl acetate,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCOC(C)=O,n-pentyl acetate,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCOC(C)=O,n-pentyl acetate,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCOC(C)=O,n-pentyl acetate,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCOC(C)=O,n-pentyl acetate,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCOC(C)=O,n-pentyl acetate,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCOC(C)=O,n-pentyl acetate,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCOC(C)=O,n-pentyl acetate,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCC(C)=O,2-pentanone,dielectric_constant,15.2,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCC(C)=O,2-pentanone,refractive_index_D25,1.3885,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCC(C)=O,2-pentanone,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCC(C)=O,2-pentanone,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCC(C)=O,2-pentanone,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCC(C)=O,2-pentanone,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCC(C)=O,2-pentanone,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCC(C)=O,2-pentanone,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCC(C)=O,2-pentanone,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCC(C)=O,2-pentanone,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)CC(C)C,MIBK,dielectric_constant,12.887,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(=O)CC(C)C,MIBK,refractive_index_D25,1.394,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(=O)CC(C)C,MIBK,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)CC(C)C,MIBK,density,0.7965,g/mL,25.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/7909/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CC(=O)CC(C)C,MIBK,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)CC(C)C,MIBK,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)CC(C)C,MIBK,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)CC(C)C,MIBK,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)CC(C)C,MIBK,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(=O)CC(C)C,MIBK,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOCCO,2-propoxyethanol,dielectric_constant,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOCCO,2-propoxyethanol,refractive_index_D25,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOCCO,2-propoxyethanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOCCO,2-propoxyethanol,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOCCO,2-propoxyethanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOCCO,2-propoxyethanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOCCO,2-propoxyethanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOCCO,2-propoxyethanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOCCO,2-propoxyethanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCOCCO,2-propoxyethanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCO,n-heptanol,dielectric_constant,11.321,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCCCCO,n-heptanol,refractive_index_D25,1.4224,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCCCCCCO,n-heptanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCO,n-heptanol,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCO,n-heptanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCO,n-heptanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCO,n-heptanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCO,n-heptanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCO,n-heptanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCCCCO,n-heptanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCOCCO,transcutol,dielectric_constant,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCOCCO,transcutol,refractive_index_D25,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCOCCO,transcutol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCOCCO,transcutol,density,0.9885,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/8146/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CCOCCOCCO,transcutol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCOCCO,transcutol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCOCCO,transcutol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCOCCO,transcutol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCOCCO,transcutol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCCOCCO,transcutol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOCCO,2-butoxyethanol,dielectric_constant,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOCCO,2-butoxyethanol,refractive_index_D25,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOCCO,2-butoxyethanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOCCO,2-butoxyethanol,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOCCO,2-butoxyethanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOCCO,2-butoxyethanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOCCO,2-butoxyethanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOCCO,2-butoxyethanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOCCO,2-butoxyethanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCCCOCCO,2-butoxyethanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)(C)C,MTBE,dielectric_constant,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)(C)C,MTBE,refractive_index_D25,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)(C)C,MTBE,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)(C)C,MTBE,density,0.7353,g/mL,25.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/15413/JSON?heading=Density,PubChem_CRC_peer_reviewed
+COC(C)(C)C,MTBE,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)(C)C,MTBE,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)(C)C,MTBE,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)(C)C,MTBE,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)(C)C,MTBE,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(C)(C)C,MTBE,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(=O)OC,dimethyl carbonate,dielectric_constant,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(=O)OC,dimethyl carbonate,refractive_index_D25,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(=O)OC,dimethyl carbonate,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(=O)OC,dimethyl carbonate,density,1.0636,g/mL,25.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/12021/JSON?heading=Density,PubChem_CRC_peer_reviewed
+COC(=O)OC,dimethyl carbonate,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(=O)OC,dimethyl carbonate,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(=O)OC,dimethyl carbonate,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(=O)OC,dimethyl carbonate,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(=O)OC,dimethyl carbonate,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+COC(=O)OC,dimethyl carbonate,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)(C)O,tert-butanol,dielectric_constant,12.47,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(C)(C)O,tert-butanol,refractive_index_D25,1.3852,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CC(C)(C)O,tert-butanol,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)(C)O,tert-butanol,density,0.7886,g/mL,20.0,https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/6386/JSON?heading=Density,PubChem_CRC_peer_reviewed
+CC(C)(C)O,tert-butanol,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)(C)O,tert-butanol,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)(C)O,tert-butanol,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)(C)O,tert-butanol,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)(C)O,tert-butanol,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CC(C)(C)O,tert-butanol,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCC,diethyl ether,dielectric_constant,4.24,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCOCC,diethyl ether,refractive_index_D25,1.3496,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+CCOCC,diethyl ether,dipole_moment,1.15,debye,20-25,https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html,university_curated_table
+CCOCC,diethyl ether,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCC,diethyl ether,kamlet_taft_alpha,0.0,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CCOCC,diethyl ether,kamlet_taft_beta,0.47,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CCOCC,diethyl ether,kamlet_taft_pi_star,0.27,dimensionless,20-25,https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf,handbook_table
+CCOCC,diethyl ether,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCC,diethyl ether,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+CCOCC,diethyl ether,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+Clc1ccccc1,chlorobenzene,dielectric_constant,5.6968,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+Clc1ccccc1,chlorobenzene,refractive_index_D25,1.5221,dimensionless,25.0,https://comp.chem.umn.edu/solvation/mnsddb.pdf,curated_database
+Clc1ccccc1,chlorobenzene,dipole_moment,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+Clc1ccccc1,chlorobenzene,density,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+Clc1ccccc1,chlorobenzene,kamlet_taft_alpha,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+Clc1ccccc1,chlorobenzene,kamlet_taft_beta,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+Clc1ccccc1,chlorobenzene,kamlet_taft_pi_star,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+Clc1ccccc1,chlorobenzene,hansen_delta_D,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+Clc1ccccc1,chlorobenzene,hansen_delta_P,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit
+Clc1ccccc1,chlorobenzene,hansen_delta_H,,not_reported,not_reported,not_found_in_audited_sources,missing_after_source_audit

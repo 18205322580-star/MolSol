@@ -1,0 +1,31 @@
+{
+  "config": {
+    "benchmark": "cold_solute",
+    "feature_set": "F",
+    "manifest": "data/splits/cold_solute.json",
+    "physical_stage": "P0"
+  },
+  "created_at_utc": "2026-09-17T01:45:43.372810+00:00",
+  "dataset_hash": "2a1613863b2027689f9fb299c1ad40258008f582d4f5eec219c87e6293876833",
+  "dataset_version": "BigSolDB 2.2",
+  "git_commit": "UNCOMMITTED_OR_NOT_A_GIT_CHECKOUT",
+  "model_parameters": {
+    "catboost_version": "1.2.10",
+    "model": "CatBoostRegressor",
+    "model_params": {
+      "bagging_temperature": 2.9900112195487916,
+      "border_count": 254,
+      "depth": 9,
+      "iterations": 1563,
+      "l2_leaf_reg": 6.240937819597152,
+      "learning_rate": 0.028827753246590343,
+      "random_strength": 1.3404878957384476,
+      "rsm": 0.5404316032461921
+    },
+    "train_only_feature_filter": true
+  },
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "python_version": "3.12.13 (main, Mar  3 2026, 12:39:30) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "seed": 20260916,
+  "split_manifest_hash": "7ff7d4431f8664d968a923b1c1e9328036cb4e068d6c335824409d8e21da7407"
+}

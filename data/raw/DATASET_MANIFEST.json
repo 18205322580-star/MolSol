@@ -1,0 +1,51 @@
+{
+  "conceptdoi": "10.5281/zenodo.15094978",
+  "doi": "10.5281/zenodo.22648301",
+  "files": {
+    "BigSolDBv2.2.csv": {
+      "expected_md5": "a1e12ae9575319ac4f89fea6a63a6422",
+      "expected_size": 24678209,
+      "observed_md5": "a1e12ae9575319ac4f89fea6a63a6422",
+      "observed_sha256": "6b63f86601369f92530bedf6b93c3fb92a2731390b28a0aabf55ad005acba401",
+      "observed_size": 24678209,
+      "url": "https://zenodo.org/api/records/22648301/files/BigSolDBv2.2.csv/content"
+    },
+    "BigSolDBv2.2_densities.csv": {
+      "expected_md5": "059ae2deadb2ad1523fd4e24b2c88133",
+      "expected_size": 120029,
+      "observed_md5": "059ae2deadb2ad1523fd4e24b2c88133",
+      "observed_sha256": "02226420d9fb3294cb32211dac7f6ff7fa067511924afdb9f1893af1e334aac6",
+      "observed_size": 120029,
+      "url": "https://zenodo.org/api/records/22648301/files/BigSolDBv2.2_densities.csv/content"
+    },
+    "BigSolDBv2.2_gamma.csv": {
+      "expected_md5": "ea4f654ce347b69218a4dc22755ea5ac",
+      "expected_size": 12728567,
+      "observed_md5": "ea4f654ce347b69218a4dc22755ea5ac",
+      "observed_sha256": "8d6d7a06240af28316a357576fd90657699e287f09a446d3cd6f40585621e592",
+      "observed_size": 12728567,
+      "url": "https://zenodo.org/api/records/22648301/files/BigSolDBv2.2_gamma.csv/content"
+    },
+    "BigSolDBv2.2_methods.csv": {
+      "expected_md5": "4e7a688055d0e8ebf4c8c3a202b29b7c",
+      "expected_size": 164212,
+      "observed_md5": "4e7a688055d0e8ebf4c8c3a202b29b7c",
+      "observed_sha256": "1ed6e3aadfd6095c4ff3e5f9307087ba7ec4a688201b94e8b5efc4827a635eae",
+      "observed_size": 164212,
+      "url": "https://zenodo.org/api/records/22648301/files/BigSolDBv2.2_methods.csv/content"
+    },
+    "BigSolDBv2.2_solid_forms.csv": {
+      "expected_md5": "3a077abad5373f52341f7915a9a38757",
+      "expected_size": 429267,
+      "observed_md5": "3a077abad5373f52341f7915a9a38757",
+      "observed_sha256": "e2f62971eb32a6806daac6da4e2d39a029235b496452c4d2e03cfdf4d9df2584",
+      "observed_size": 429267,
+      "url": "https://zenodo.org/api/records/22648301/files/BigSolDBv2.2_solid_forms.csv/content"
+    }
+  },
+  "publication_date": "2026-09-07",
+  "record_id": 22648301,
+  "retrieved_at_utc": "2026-09-16T04:39:17Z",
+  "source_record_url": "https://zenodo.org/records/22648301",
+  "title": "BigSolDB 2.2: A Comprehensive Dataset of Solubility Values for Organic Compounds in Organic Solvents and Water at Various Temperatures"
+}

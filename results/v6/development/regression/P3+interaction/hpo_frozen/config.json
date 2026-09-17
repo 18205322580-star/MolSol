@@ -1,0 +1,11 @@
+{
+  "manifest": "data/splits/development_cold_solute_fold0.json",
+  "n_jobs": 8,
+  "outer_test_used": true,
+  "output": "results/v6/development/regression/P3+interaction/hpo_frozen",
+  "output_dir": "results/v6/development/regression",
+  "params": "results/v6/hpo/20260916T152855Z-e963c1cc/frozen_params.json",
+  "run_label": "hpo_frozen",
+  "seed": 20260916,
+  "stage": "P3+interaction"
+}

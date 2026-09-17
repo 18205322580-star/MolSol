@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.egg-info/
+
+# Raw data are downloaded artifacts; keep the directory but never commit contents.
+data/raw/*.csv
+data/raw/*.part
+data/raw/v2.0/*.csv
+data/raw/v2.0/*.part
+
+# Generated artifacts
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.json
+data/processed/*.npz
+data/splits/*.json
+reports/*.csv
+reports/*.json
+reports/*.md
+results/**
+models/**
+!models/.gitkeep

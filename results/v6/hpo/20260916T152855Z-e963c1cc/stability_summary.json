@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "MAE_mean": 0.659574311366561,
+      "RMSE_mean": 0.8743796288113832,
+      "RMSE_std": 0.002416540478141212,
+      "Spearman_ge5_mean": NaN,
+      "pairwise_delta05_mean": 0.8795518207282913,
+      "params": {
+        "bagging_temperature": 2.9900112195487916,
+        "border_count": 254,
+        "depth": 9,
+        "iterations": 1563,
+        "l2_leaf_reg": 6.240937819597152,
+        "learning_rate": 0.028827753246590343,
+        "random_strength": 1.3404878957384476,
+        "rsm": 0.5404316032461921
+      },
+      "top1_accuracy_mean": NaN,
+      "top3_mean_regret_mean": NaN,
+      "trial_number": 3,
+      "trial_rank_by_RMSE": 1
+    },
+    {
+      "MAE_mean": 0.6612414222230177,
+      "RMSE_mean": 0.8796108162754733,
+      "RMSE_std": 0.008169592362518092,
+      "Spearman_ge5_mean": NaN,
+      "pairwise_delta05_mean": 0.8837535014005602,
+      "params": {
+        "bagging_temperature": 2.5871250784379742,
+        "border_count": 254,
+        "depth": 7,
+        "iterations": 2387,
+        "l2_leaf_reg": 0.4374887343712248,
+        "learning_rate": 0.021032011025062598,
+        "random_strength": 1.2117826707205912,
+        "rsm": 0.5301175739262182
+      },
+      "top1_accuracy_mean": NaN,
+      "top3_mean_regret_mean": NaN,
+      "trial_number": 22,
+      "trial_rank_by_RMSE": 2
+    },
+    {
+      "MAE_mean": 0.6612005101887589,
+      "RMSE_mean": 0.8751692393615637,
+      "RMSE_std": 0.006678612945158603,
+      "Spearman_ge5_mean": NaN,
+      "pairwise_delta05_mean": 0.8781512605042017,
+      "params": {
+        "bagging_temperature": 3.12463444492709,
+        "border_count": 254,
+        "depth": 9,
+        "iterations": 1679,
+        "l2_leaf_reg": 2.2797174167779275,
+        "learning_rate": 0.031026016311933153,
+        "random_strength": 1.0859804778589528,
+        "rsm": 0.5604941151216334
+      },
+      "top1_accuracy_mean": NaN,
+      "top3_mean_regret_mean": NaN,
+      "trial_number": 24,
+      "trial_rank_by_RMSE": 3
+    }
+  ],
+  "selection": {
+    "MAE_mean": 0.659574311366561,
+    "RMSE_mean": 0.8743796288113832,
+    "RMSE_std": 0.002416540478141212,
+    "Spearman_ge5_mean": NaN,
+    "pairwise_delta05_mean": 0.8795518207282913,
+    "params": {
+      "bagging_temperature": 2.9900112195487916,
+      "border_count": 254,
+      "depth": 9,
+      "iterations": 1563,
+      "l2_leaf_reg": 6.240937819597152,
+      "learning_rate": 0.028827753246590343,
+      "random_strength": 1.3404878957384476,
+      "rsm": 0.5404316032461921
+    },
+    "top1_accuracy_mean": NaN,
+    "top3_mean_regret_mean": NaN,
+    "trial_number": 3,
+    "trial_rank_by_RMSE": 1
+  }
+}

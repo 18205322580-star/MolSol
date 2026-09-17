@@ -1,0 +1,9 @@
+{
+  "feature_set": "F",
+  "max_rows_per_solute": 8,
+  "n_jobs": 8,
+  "run_dir": "/Users/wgj/Desktop/molsol/results/v6/hpo/20260916T152855Z-e963c1cc",
+  "seed": 20260916,
+  "timeout": 14400,
+  "trials": 40
+}

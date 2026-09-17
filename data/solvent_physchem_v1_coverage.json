@@ -1,0 +1,67 @@
+{
+  "table": "/Users/wgj/Desktop/molsol/data/solvent_physchem_v1.csv",
+  "provenance": "/Users/wgj/Desktop/molsol/data/solvent_physchem_v1_provenance.csv",
+  "n_solvents": 55,
+  "primary_key": "canonical_solvent_smiles",
+  "coverage": {
+    "dielectric_constant": {
+      "n_finite": 43,
+      "n_total": 55,
+      "coverage": 0.7818181818181819
+    },
+    "dipole_moment": {
+      "n_finite": 17,
+      "n_total": 55,
+      "coverage": 0.3090909090909091
+    },
+    "refractive_index_D25": {
+      "n_finite": 43,
+      "n_total": 55,
+      "coverage": 0.7818181818181819
+    },
+    "density": {
+      "n_finite": 25,
+      "n_total": 55,
+      "coverage": 0.45454545454545453
+    },
+    "kamlet_taft_alpha": {
+      "n_finite": 17,
+      "n_total": 55,
+      "coverage": 0.3090909090909091
+    },
+    "kamlet_taft_beta": {
+      "n_finite": 17,
+      "n_total": 55,
+      "coverage": 0.3090909090909091
+    },
+    "kamlet_taft_pi_star": {
+      "n_finite": 17,
+      "n_total": 55,
+      "coverage": 0.3090909090909091
+    },
+    "hansen_delta_D": {
+      "n_finite": 15,
+      "n_total": 55,
+      "coverage": 0.2727272727272727
+    },
+    "hansen_delta_P": {
+      "n_finite": 15,
+      "n_total": 55,
+      "coverage": 0.2727272727272727
+    },
+    "hansen_delta_H": {
+      "n_finite": 15,
+      "n_total": 55,
+      "coverage": 0.2727272727272727
+    }
+  },
+  "missing_values_are_nan": true,
+  "no_temperature_extrapolation": true,
+  "sources": {
+    "dielectric_and_refractive": "https://comp.chem.umn.edu/solvation/mnsddb.pdf",
+    "dipole": "https://www-archiv.fdm.uni-hamburg.de/b-online/library/newton/Chy251_253/Lectures/Solvents/Solvents.html",
+    "density": "PubChem PUG-View rows with peer-reviewed CRC/handbook references",
+    "kamlet_taft": "https://catalogimages.wiley.com/images/db/pdf/0471498491.excerpt.pdf",
+    "hansen": "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cctc.202301393"
+  }
+}

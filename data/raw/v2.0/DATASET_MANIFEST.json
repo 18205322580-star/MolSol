@@ -1,0 +1,27 @@
+{
+  "conceptdoi": "10.5281/zenodo.15094978",
+  "doi": "10.5281/zenodo.15094979",
+  "files": {
+    "BigSolDBv2.0.csv": {
+      "expected_md5": "1e6d8a510387746e9faab5f39dc46317",
+      "expected_size": 18280116,
+      "observed_md5": "1e6d8a510387746e9faab5f39dc46317",
+      "observed_sha256": "879f55f39db977e295c705e304d011d89d6e10da1daaa3f069181108c1de38b0",
+      "observed_size": 18280116,
+      "url": "https://zenodo.org/api/records/15094979/files/BigSolDBv2.0.csv/content"
+    },
+    "BigSolDBv2.0_densities.csv": {
+      "expected_md5": "059ae2deadb2ad1523fd4e24b2c88133",
+      "expected_size": 120029,
+      "observed_md5": "059ae2deadb2ad1523fd4e24b2c88133",
+      "observed_sha256": "02226420d9fb3294cb32211dac7f6ff7fa067511924afdb9f1893af1e334aac6",
+      "observed_size": 120029,
+      "url": "https://zenodo.org/api/records/15094979/files/BigSolDBv2.0_densities.csv/content"
+    }
+  },
+  "publication_date": "2025-03-27",
+  "record_id": 15094979,
+  "retrieved_at_utc": "2026-09-16T04:41:59Z",
+  "source_record_url": "https://zenodo.org/records/15094979",
+  "title": "BigSolDB 2.0: A Comprehensive Dataset of Solubility Values for Organic Compounds in Organic Solvents and Water at Various Temperatures"
+}

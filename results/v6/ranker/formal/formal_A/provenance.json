@@ -1,0 +1,24 @@
+{
+  "config": {
+    "benchmark": "cold_solute",
+    "loss": "YetiRankPairwise",
+    "model": "CatBoostRanker"
+  },
+  "created_at_utc": "2026-09-17T03:13:05.836396+00:00",
+  "dataset_hash": "2a1613863b2027689f9fb299c1ad40258008f582d4f5eec219c87e6293876833",
+  "dataset_version": "BigSolDB 2.2",
+  "git_commit": "UNCOMMITTED_OR_NOT_A_GIT_CHECKOUT",
+  "model_parameters": {
+    "group_key": "canonical_solute_smiles + normalized Temperature_K",
+    "model_params": {
+      "depth": 7,
+      "iterations": 500,
+      "learning_rate": 0.03
+    },
+    "ranking_score_is_not_logS": true
+  },
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "python_version": "3.12.13 (main, Mar  3 2026, 12:39:30) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "seed": 20260916,
+  "split_manifest_hash": "7ff7d4431f8664d968a923b1c1e9328036cb4e068d6c335824409d8e21da7407"
+}

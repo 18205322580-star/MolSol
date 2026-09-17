@@ -1,0 +1,15 @@
+# Production defaults for novel solute + known laboratory solvent screening.
+target: log_mole_fraction
+
+temperature_range:
+  # Laboratory-facing limits in degrees Celsius; null means do not impose one.
+  min: null
+  max: null
+
+# Leave empty until the laboratory supplies its actual panel. The coverage
+# report marks eligible solvents without inventing a lab-specific choice.
+solvents: []
+
+minimum_coverage:
+  rows: 50
+  unique_solutes: 20

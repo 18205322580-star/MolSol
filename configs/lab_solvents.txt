@@ -1,0 +1,2 @@
+# One canonical or parseable solvent SMILES per line.
+# Leave empty until the laboratory supplies its actual solvent panel.

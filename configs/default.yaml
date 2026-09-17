@@ -1,0 +1,26 @@
+dataset:
+  zenodo_record: 22648301
+  version: "2.2"
+  primary_target: "log10_mole_fraction"
+  secondary_target: "logS_Lsolvent"
+  canonicalization: "rdkit_mol_to_canonical_smiles_isomeric"
+features:
+  morgan_radius: 2
+  morgan_n_bits: 2048
+  include_descriptors: true
+  include_pair_features: true
+  include_temperature: true
+splits:
+  seed: 20260916
+  n_folds: 5
+  validation_fraction: 0.2
+training:
+  smoke_n_estimators: 50
+  full_n_estimators: 500
+  catboost_random_seed: 20260916
+  n_jobs: 1
+evaluation:
+  pairwise_delta_thresholds: [0.3, 0.5]
+  ranking_candidate_thresholds: [3, 5, 8]
+  screening_min_candidates: 5
+

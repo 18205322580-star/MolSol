@@ -1,0 +1,7 @@
+{
+  "manifest": "data/splits/cold_solute.json",
+  "n_jobs": 8,
+  "params": "results/v6/ranker/development/grid_A_3000/selected_params.json",
+  "regression_run": "results/v6/formal_regression/P0/hpo_frozen",
+  "seed": 20260916
+}

@@ -1,0 +1,6 @@
+{
+  "manifest": "data/splits/development_cold_solute_fold0.json",
+  "n_jobs": 8,
+  "output": "results/v6/ranker/development/grid_A_3000",
+  "seed": 20260916
+}

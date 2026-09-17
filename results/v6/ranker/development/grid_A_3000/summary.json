@@ -1,0 +1,63 @@
+{
+  "benchmark": "development_cold_solute_fold0",
+  "duplicate_policy": "Ranker only: median by solute/solvent/normalized temperature",
+  "feature_schema_hash": "17a0619849e5245fdeacf3473b7f550ccbbc7e8af84d89c150875453db516542",
+  "feature_set": "A",
+  "grid": {
+    "depth": [
+      5,
+      6,
+      7
+    ],
+    "iterations": [
+      500,
+      1000,
+      1500
+    ],
+    "learning_rate": [
+      0.03,
+      0.06,
+      0.1
+    ]
+  },
+  "grid_size": 27,
+  "max_train_groups": 3000,
+  "n_train": 26551,
+  "n_train_groups": 3000,
+  "n_train_groups_full_before_cap": 7509,
+  "n_validation": 16181,
+  "n_validation_groups": 1888,
+  "rank_loss": "YetiRankPairwise",
+  "selected": {
+    "best_iteration": 0,
+    "catboost_thread_count": 4,
+    "depth": 7,
+    "elapsed_seconds": 48.50385117530823,
+    "iterations": 500,
+    "learning_rate": 0.03,
+    "rank_NDCG@3": 0.761686349011308,
+    "rank_NDCG@5": 0.8079762556791689,
+    "rank_median_group_size": 9.0,
+    "rank_n": 16181,
+    "rank_n_groups": 1888,
+    "rank_pairwise_delta03": 0.7066564009239168,
+    "rank_pairwise_delta05": 0.743022410468755,
+    "rank_spearman_ge5": 0.4386907051420224,
+    "rank_top1_accuracy": 0.3559322033898305,
+    "rank_top3_P90_regret": 0.2948978376514262,
+    "rank_top3_mean_regret": 0.09660719063053057,
+    "rank_top3_median_regret": 0.0
+  },
+  "selected_params": {
+    "depth": 7,
+    "iterations": 500,
+    "learning_rate": 0.03
+  },
+  "selection_order": [
+    "rank_top3_mean_regret",
+    "rank_top1_accuracy",
+    "rank_pairwise_delta05",
+    "rank_spearman_ge5"
+  ],
+  "status": "COMPLETE"
+}

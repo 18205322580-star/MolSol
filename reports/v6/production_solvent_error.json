@@ -1,0 +1,6 @@
+{
+  "global_rmse": 0.7752287107871609,
+  "n_solvents": 55,
+  "source_run": "results/v6/formal_regression/P0/hpo_frozen",
+  "warning_rows": 13
+}

@@ -1,0 +1,39 @@
+{
+  "filter_definitions": {
+    "CONTROLLED": "FULL plus equilibrium protocol, reported method, and thermostated temperature control",
+    "FULL": "valid canonical solute and solvent, finite T>0, primary x in open interval (0,1)",
+    "STRICT_THERMO": "FULL plus exact gamma-file match with finite Tm, fusion enthalpy, and ln_gamma"
+  },
+  "gamma_identity_validation": {
+    "gamma_matches": true,
+    "gamma_max_abs_error": 1.3160024536773562e-05,
+    "gamma_max_relative_error": 3.3310003296347706e-10,
+    "gamma_rows_compared": 59657,
+    "ln_gamma_matches": true,
+    "ln_gamma_max_abs_error": 3.3236524643598386e-10,
+    "ln_gamma_max_relative_error": 9.693972691371526e-07,
+    "ln_gamma_rows_compared": 59657,
+    "ln_x_ideal_matches": true,
+    "ln_x_ideal_max_abs_error": 3.3236347007914446e-10,
+    "ln_x_ideal_max_relative_error": 1.8528705796523326e-11,
+    "ln_x_ideal_rows_compared": 59657
+  },
+  "n_controlled": 122993,
+  "n_full": 125433,
+  "n_invalid_smiles_entries": 319,
+  "n_model_eligible": 125433,
+  "n_rows_processed": 125752,
+  "n_rows_raw": 125752,
+  "n_strict_thermo": 59572,
+  "processed_schema_sha256": "ed6d36b71422410479175c765b9444c77a76ecccbbc47e539a43ba2f4a461db3",
+  "raw_label_validation": {
+    "logS_Lsolvent_matches": true,
+    "logS_Lsolvent_max_abs_error": 6.226110738083435e-10,
+    "logS_Lsolvent_rows_compared": 122249,
+    "log_mole_fraction_matches": true,
+    "log_mole_fraction_max_abs_error": 6.661338147750939e-15,
+    "log_mole_fraction_rows_compared": 125752,
+    "mole_fraction_ge_one_rows": 0,
+    "mole_fraction_nonpositive_rows": 0
+  }
+}
