@@ -14,9 +14,9 @@ formal results use fixed, manifest-backed group splits rather than random row
 splits. Every result stores the dataset hashes, split hash, configuration,
 seed, and prediction rows needed for later auditing.
 
-## V2 release
+## V6 release
 
-The V2 release is the V6 research checkpoint. Its production route is a
+The V6 release is the current research checkpoint. Its production route is a
 CPU-first CatBoostRegressor for `novel solute + known solvent + temperature`,
 with target `log10(mole fraction)`. The final formal cold-solute 5-fold
 benchmark reports RMSE `0.775229`, MAE `0.593231`, R² `0.577168`, and
@@ -76,16 +76,16 @@ does not invent a lab-specific solvent panel.
 .venv/bin/python models/production_model/predict_screen.py --solute-smiles 'CCOc1ccccc1' --temperature-C 25
 .venv/bin/python scripts/update_lab_data.py
 
-# V2 / V6 production bundle
+# V6 production bundle
 .venv/bin/python scripts/predict_v6.py --model-dir models/production_model_v6 --solute-smiles 'CCOc1ccccc1' --solvent-smiles 'CCO' --temperature-C 25
 .venv/bin/python scripts/predict_screen_v6.py --model-dir models/production_model_v6 --solute-smiles 'CCOc1ccccc1' --temperature-C 25 --solvents 'ethanol,water,acetonitrile'
 ```
 
 The production bundle records its feature schema, train-only filter, model
 parameters, categorical mappings, cache hashes, and domain warnings under
-`models/production_model/`. The V5 ablation, HPO, ensemble, kNN, and residual
-correction decisions are summarized in `reports/final_report.md`; V2/V6
-evidence is summarized in `reports/v6/final_report.md`.
+`models/production_model_v6/`. The V5 ablation, HPO, ensemble, kNN, and residual
+correction decisions are summarized in `reports/final_report.md`; V6 evidence
+is summarized in `reports/v6/final_report.md`.
 
 ## Data provenance
 
